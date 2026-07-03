@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hermes Agent — 你的 AI 夥伴</title>
+  <style>
+    :root {
+      --bg: #0d0f14;
+      --surface: #161820;
+      --border: #252830;
+      --text: #e4e6ec;
+      --muted: #8b8fa3;
+      --accent: #7c5cfc;
+      --accent-glow: #9b7eff;
+      --green: #3fb950;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container { max-width: 880px; margin: 0 auto; padding: 2rem 1.5rem; }
+    header {
+      text-align: center;
+      padding: 4rem 0 2rem;
+    }
+    .logo {
+      font-size: 3.5rem;
+      margin-bottom: 0.5rem;
+      filter: drop-shadow(0 0 20px rgba(124, 92, 252, 0.4));
+    }
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--accent-glow), #6ee7b7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 0.5rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.35rem 1rem;
+      font-size: 0.85rem;
+      color: var(--accent-glow);
+      margin: 0 0.25rem 0.5rem;
+    }
+    section {
+      margin: 2.5rem 0;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--accent-glow);
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .card-icon { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    .card h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+    .card p { color: var(--muted); font-size: 0.9rem; }
+    .feature-list {
+      list-style: none;
+    }
+    .feature-list li {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .feature-list li:last-child { border-bottom: none; }
+    .check { color: var(--green); font-weight: bold; }
+    .code-block {
+      background: #0a0b0f;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      overflow-x: auto;
+      font-family: 'JetBrains Mono', 'Fira Code', monospace;
+      font-size: 0.85rem;
+      color: #a5d6ff;
+      margin: 1rem 0;
+    }
+    .code-block .prompt { color: var(--green); }
+    .code-block .comment { color: var(--muted); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 3rem 0 2rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+    footer a { color: var(--accent-glow); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.8rem; }
+      .logo { font-size: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">⚡</div>
+      <h1>Hermes Agent</h1>
+      <p class="subtitle">由 Nous Research 打造的智慧型 AI 助手</p>
+      <div>
+        <span class="badge">🐧 Linux</span>
+        <span class="badge">🍎 macOS</span>
+        <span class="badge">🪟 Windows</span>
+        <span class="badge">🤖 AI Agent</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>🧠 什麼是 Hermes Agent？</h2>
+      <p>
+        Hermes Agent 是一個<strong>全能的 AI 助手</strong>，運行在本機終端機中。
+        它不只是聊天機器人——它能<strong>執行命令、讀寫檔案、操作瀏覽器、
+        驅動桌面應用程式、管理 GitHub、發送訊息</strong>，真正做到「說做就做」。
+      </p>
+    </section>
+
+    <section>
+      <h2>🛠 核心能力</h2>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">💻</div>
+          <h3>終端機操作</h3>
+          <p>執行 shell 指令、管理套件、啟動服務、跑測試，完整的 Linux 環境控制。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📁</div>
+          <h3>檔案管理</h3>
+          <p>讀寫檔案、搜尋程式碼、精準修改，支援 regex、patch、語法檢查。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌐</div>
+          <h3>瀏覽器控制</h3>
+          <p>導航網頁、填表單、點擊按鈕、擷取內容，自動化所有網頁操作。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🖥</div>
+          <h3>桌面驅動</h3>
+          <p>在背景控制桌面應用程式——點擊、打字、拖曳，不搶佔你的滑鼠鍵盤。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🐙</div>
+          <h3>GitHub 整合</h3>
+          <p>建立 repo、發 PR、code review、管理 issues，完整的開發工作流。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⏰</div>
+          <h3>排程任務</h3>
+          <p>Cron job 定時執行，自動回報、監控、通知，設定一次永久運作。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>✨ 亮點功能</h2>
+      <ul class="feature-list">
+        <li><span class="check">✓</span> <strong>多平台支援</strong> — Telegram、Discord、Slack、終端機，隨時隨地召喚</li>
+        <li><span class="check">✓</span> <strong>持久記憶</strong> — 跨 session 記住你的偏好與習慣，越用越聰明</li>
+        <li><span class="check">✓</span> <strong>技能系統</strong> — 可擴充的技能模組，從資料科學到音樂創作應有盡有</li>
+        <li><span class="check">✓</span> <strong>子代理委派</strong> — 平行執行多個子任務，大幅提升效率</li>
+        <li><span class="check">✓</span> <strong>多模型支援</strong> — Claude、GPT、DeepSeek、Gemini，自由切換</li>
+        <li><span class="check">✓</span> <strong>語音輸出</strong> — TTS 文字轉語音，用聽的接收結果</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🚀 快速開始</h2>
+      <div class="code-block">
+        <span class="comment"># 安裝 Hermes Agent</span><br>
+        <span class="prompt">$</span> curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash<br><br>
+        <span class="comment"># 設定 API 金鑰</span><br>
+        <span class="prompt">$</span> hermes config set provider.openai.api_key YOUR_KEY<br><br>
+        <span class="comment"># 啟動！</span><br>
+        <span class="prompt">$</span> hermes run
+      </div>
+    </section>
+
+    <section>
+      <h2>📊 技術棧</h2>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">🐍</div>
+          <h3>Python 3.13</h3>
+          <p>核心以 Python 構建，高效且易擴充。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔧</div>
+          <h3>Linux 原生</h3>
+          <p>深度整合 Linux 生態，從套件管理到系統監控。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔌</div>
+          <h3>MCP / API</h3>
+          <p>支援 MCP 協定與 REST API，輕鬆串接外部服務。</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Powered by <a href="https://nousresearch.com">Nous Research</a> ·
+        <a href="https://hermes-agent.nousresearch.com/docs">Documentation</a> ·
+        <a href="https://github.com/bine-hermes">GitHub</a>
+      </p>
+      <p style="margin-top:0.5rem">Built with ❤️ by Hermes Agent itself</p>
+    </footer>
+  </div>
+</body>
+</html>
