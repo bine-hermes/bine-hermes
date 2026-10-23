@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hermes-calendar</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 720px; margin: 4rem auto; padding: 0 1.25rem;
+         font: 16px/1.75 -apple-system, "Segoe UI", "Noto Sans TC", sans-serif; }
+  h1 { font-size: 1.7rem; margin-bottom: .3rem; }
+  .sub { color: #888; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2.2rem; }
+  a { color: #4a8fe0; }
+  footer { margin-top: 3.5rem; color: #888; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>hermes-calendar</h1>
+<p class="sub">A private, single-user Google Calendar automation tool.</p>
+
+<h2>What it does</h2>
+<p>
+  <strong>hermes-calendar</strong> lets its owner schedule calendar events through a personal
+  AI assistant. The owner tells the assistant what to put on their calendar in plain language;
+  the assistant creates or updates the corresponding event in a dedicated Google Calendar
+  owned by the same person, and sends the owner reminders.
+</p>
+
+<h2>Who it is for</h2>
+<p>
+  It is not a public product. There is no sign-up, no account system, and no multi-user
+  support. It connects to exactly one Google account — the owner's own — with the owner's
+  explicit OAuth consent.
+</p>
+
+<h2>Google API usage</h2>
+<p>
+  The application requests a single scope,
+  <code>https://www.googleapis.com/auth/calendar</code>, and uses it only to create, update
+  and read back calendar events in the owner's own calendar. It does not access Gmail, Drive,
+  Contacts, or any other Google service. No data is sold or shared with third parties.
+</p>
+
+<ul>
+  <li><a href="./privacy.html">Privacy Policy / 隱私權政策</a></li>
+</ul>
+
+<footer>
+  Contact: <a href="mailto:ckpcuser@gmail.com">ckpcuser@gmail.com</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hermes-calendar — Privacy Policy / 隱私權政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 3rem auto; padding: 0 1.25rem;
+         font: 16px/1.7 -apple-system, "Segoe UI", "Noto Sans TC", sans-serif; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; border-bottom: 1px solid #8884;
+       padding-bottom: .3rem; }
+  .meta { color: #888; font-size: .9rem; }
+  code { background: #8881; padding: .1em .35em; border-radius: 4px; }
+  footer { margin-top: 3rem; color: #888; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — hermes-calendar</h1>
+<p class="meta">Last updated: 2026-10-23 · 最後更新：2026年10月23日</p>
+
+<h2>1. What this application is</h2>
+<p>
+  <strong>hermes-calendar</strong> is a private, single-user automation tool. It connects to
+  Google Calendar on behalf of its owner only, in order to create and update calendar events
+  that the owner asks an AI assistant (Hermes) to schedule. It is not offered as a public
+  service, has no public sign-up, and is used by exactly one person: its owner.
+</p>
+
+<h2>2. What data is accessed</h2>
+<p>With the owner's explicit OAuth consent, the application requests one scope:</p>
+<p><code>https://www.googleapis.com/auth/calendar</code></p>
+<p>This permits reading and writing calendar events in the owner's own Google Calendar
+   account. The application does <em>not</em> request access to Gmail, Drive, Contacts,
+   profile data, or any other Google service.</p>
+
+<h2>3. How data is used</h2>
+<ul>
+  <li>To create, update and delete calendar events the owner has requested.</li>
+  <li>To read back those same events so the owner's schedule can be displayed and used to
+      trigger the owner's own reminders.</li>
+</ul>
+<p>Calendar contents are used solely to carry out these functions. No profiling, advertising,
+   analytics, or automated decision-making is performed on this data.</p>
+
+<h2>4. Storage and retention</h2>
+<p>
+  Event data is written directly to the owner's Google Calendar account. A local copy of the
+  event list is kept on the owner's own private machine solely as a working cache, and OAuth
+  credentials are stored in a file readable only by the owner's operating-system user account
+  (<code>chmod 600</code>).
+</p>
+<p>
+  Data is retained only while the owner uses the application. The owner can delete any event
+  in Google Calendar at any time, and revoking the application's access immediately stops all
+  further access.
+</p>
+
+<h2>5. Sharing and disclosure</h2>
+<p>
+  Data is <strong>never</strong> sold, rented, transferred, or disclosed to any third party.
+  It is not used to train machine-learning models. No third-party analytics, advertising or
+  tracking services are embedded. The only parties with access are the owner and Google (as
+  the calendar provider), under Google's own Terms of Service.
+</p>
+
+<h2>6. Security</h2>
+<p>
+  Authentication uses Google OAuth 2.0. The application never receives, stores, or transmits
+  the owner's Google password. Access tokens are short-lived and refreshed via a token that
+  the owner can revoke at any time at
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+</p>
+
+<h2>7. Limited Use disclosure</h2>
+<p>
+  The application's use and transfer of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+  Services User Data Policy</a>, including the Limited Use requirements.
+</p>
+
+<h2>8. Children</h2>
+<p>The application is not directed at children and collects no data from them.</p>
+
+<h2>9. Changes</h2>
+<p>
+  Any change to this policy will be published on this page with an updated date. Continued
+  use of the application after a change constitutes acceptance of the revised policy.
+</p>
+
+<h2>10. Contact</h2>
+<p>
+  Questions or data-deletion requests:
+  <a href="mailto:ckpcuser@gmail.com">ckpcuser@gmail.com</a>
+</p>
+
+<h2 lang="zh-Hant">中文摘要</h2>
+<p lang="zh-Hant">
+  本應用程式（hermes-calendar）僅供其擁有者一人使用，透過 OAuth 存取擁有者「自己的」
+  Google 日曆，用途僅限於建立與維護擁有者要求的行程。不讀取 Gmail、雲端硬碟或聯絡人，
+  不蒐集分析數據，不將任何資料販售、轉移或提供給第三方，也不用於訓練模型。
+  擁有者隨時可在 <a href="https://myaccount.google.com/permissions">Google 帳號權限頁</a>
+  撤銷授權，撤銷後即刻停止一切存取。
+</p>
+
+<footer>hermes-calendar · single-user private tool · no third-party sharing</footer>
+</body>
+</html>
